@@ -2,7 +2,7 @@
 
 **Web hosting, a SQL data warehouse and AI-agent access in one account, run entirely in the EU.**
 
-veldhost is managed hosting for small and medium businesses, agencies and developers. Sites, domains, DNS, business email, backups, staging and monitoring are looked after in one place, under the GDPR, with no US cloud, CDN or DNS provider in the path.
+veldhost is a managed web hosting company based in Enschede, the Netherlands, for small and medium businesses, agencies and developers. Sites, domains, DNS, business email, backups, staging and monitoring are looked after in one place, under the GDPR, with no US cloud, CDN or DNS provider in the path.
 
 [Website](https://veldhost.eu) · [Hosting](https://veldhost.eu/webhosting) · [Data](https://veldhost.eu/data) · [AI & agents](https://veldhost.eu/ai) · [Pricing](https://veldhost.eu/plans) · [Docs](https://veldhost.eu/docs) · [Blog](https://veldhost.eu/blog) · [Roadmap](https://veldhost.eu/roadmap)
 
@@ -21,6 +21,10 @@ Your agent can check health and logs, deploy from git and roll back, manage DNS 
 
 ## Open source
 
+- [**veldhost-js**](https://github.com/Veldhost/veldhost-js): the TypeScript SDK for the veldhost API. `npm install @veldhost/sdk`
+- [**deploy-action**](https://github.com/Veldhost/deploy-action): deploy a site from a GitHub workflow and wait for the result.
+- [**warehouse-examples**](https://github.com/Veldhost/warehouse-examples): SQL pipelines, a nightly job and a dashboard for the data warehouse.
+- [**mcp-examples**](https://github.com/Veldhost/mcp-examples): settings and prompts to connect Claude, ChatGPT, Cursor and other assistants.
 - [**veld-monitor-controls**](https://github.com/Veldhost/veld-monitor-controls): native brightness and display controls for external monitors in GNOME Quick Settings. Also on [GNOME Extensions](https://extensions.gnome.org/extension/11468/veld-monitor-controls/).
 
 More on [veldhost.eu/open-source](https://veldhost.eu/open-source).
