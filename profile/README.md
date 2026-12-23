@@ -21,6 +21,7 @@ Your agent can check health and logs, deploy from git and roll back, manage DNS 
 
 ## Open source
 
+- [**veldhost-php**](https://github.com/Veldhost/veldhost-php): the PHP SDK for the veldhost API. `composer require veldhost/sdk`
 - [**veldhost-js**](https://github.com/Veldhost/veldhost-js): the TypeScript SDK for the veldhost API. `npm install @veldhost/sdk`
 - [**deploy-action**](https://github.com/Veldhost/deploy-action): deploy a site from a GitHub workflow and wait for the result.
 - [**warehouse-examples**](https://github.com/Veldhost/warehouse-examples): SQL pipelines, a nightly job and a dashboard for the data warehouse.
